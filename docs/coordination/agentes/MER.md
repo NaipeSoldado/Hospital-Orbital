@@ -5,3 +5,4 @@
 **Verificación:** ningún precio sin etiqueta de supuesto o fuente; rangos coherentes (bajo ≤ central ≤ alto); unidades explícitas (unidad, caja, por m²).
 **Errores ya cometidos:** ninguno propio aún; el hueco de compras no estaba cubierto por los 8 perfiles.
 **Lecturas por verificar:** datos de compras públicas de Chile y referencias de costos de construcción (`no_verificado`).
+**Corrección ronda 1:** no usar listas de precios o catálogos de terceros sin licencia ni siquiera para "calibrar": solo se registra la referencia con estado pendiente. Los rangos se construyen con juicio de orden de magnitud o fuentes con licencia verificada.

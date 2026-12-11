@@ -5,3 +5,4 @@
 **Verificación:** AC-INV (ningún ítem en dos clases; casos de prueba). Dotación de ejemplo para 10 OR: 10 mesas/lámparas/máquinas/monitores, 20 bombas, 60 cajas (~2400 piezas), 3 autoclaves `[supuesto]`.
 **Errores ya cometidos:** `reusable_unit` como clase (sustituido por asset_composition); 7/8 agentes vieron conflicto accesorio/consumible desechable → resuelto con D-15.
 **Lecturas por verificar:** clasificaciones de dispositivos médicos y normas de equipos (`no_verificado`).
+**Corrección ronda 1:** un accesorio que alcanza `max_uses` pasa a estado `baja` (la caja queda incompleta hasta reponerlo); no existe un estado "reposición".
