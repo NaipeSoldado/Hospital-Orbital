@@ -23,7 +23,7 @@ El prompt inicial pedía una revisión del planteamiento v0.2 por un consejo mul
 - **SRC-001 y SRC-003:** evidencia de un subagente, sin reverificar.
 
 ## 4. Propuesta bajo evaluación (segunda ronda del consejo)
-Usar West Riverside solo como envolvente (niveles, estructura, arquitectura) y como fuente de redes MEP reales; diseñar el bloque quirúrgico como capa sintética propia sobre un nivel; la cadena eléctrica con emergencia es sintética. Los IFC originales no entran al repo. Resultado de la ronda 2 (ya emitido): `docs/reviews/council-review-v0.2-round2.md` — aprobada con condiciones y alcance reducido (red operativa sintética; IFC como envolvente y referencia).
+Usar West Riverside solo como envolvente (niveles, estructura, arquitectura) y como fuente de redes MEP reales; diseñar el bloque quirúrgico como capa sintética propia sobre un nivel; la cadena eléctrica con emergencia es sintética. Los IFC originales no entran al repo. Resultado de la ronda 2 (ya emitido): `docs/reviews/council-review-v0.2-round2.md (y round3 / planteamiento-v0.3)` — aprobada con condiciones y alcance reducido (red operativa sintética; IFC como envolvente y referencia).
 
 ## 5. Reglas para trabajar aquí (resumen de `AGENTS.md`)
 - Distinguir hechos, supuestos y propuestas; no presentar fuentes como verificadas sin evidencia.
