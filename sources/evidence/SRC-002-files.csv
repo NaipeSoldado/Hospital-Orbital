@@ -1,0 +1,8 @@
+file,schema,bytes,sha256,discipline,source_url,license,note
+arc_ifc4.ifc,IFC4,80937122,230afa4d72a59c9ce18cdd9a7bc7c5c3e409a46078de6e14b19741b4cf92cf09,Architecture,https://huggingface.co/datasets/sylvainHellin/ifc-bench/tree/main/projects/west_riverside_hospital,CC BY 3.0,archivo original recibido del responsable; no incluido en el repo
+mech_ifc4.ifc,IFC4,73047260,04a29bc312fe0b026634ad86390e8b72c1d1c1765255351f787503d3d8ce1c13,Mechanical,same,CC BY 3.0,idem
+sprinkle_ifc4.ifc,IFC4,33990094,0e30c25a77ebcd75b2fc3a6cb87dc3891bd476f60a269e36eb5e0149bcc06ea7,Sprinklers,same,CC BY 3.0,idem
+plumb_ifc4.ifc,IFC4,23762808,bb53f0eb8f7295e91e0fb6ec6b79a30022a2e0e248714aab6bb1a8930c4793dd,Plumbing,same,CC BY 3.0,idem
+str_ifc4.ifc,IFC4,6484576,7eed88eb21dafdc5a5950d9b1ee18df3fd00fcd376a14fd1bae80658e371975e,Structural,same,CC BY 3.0,idem
+elec_ifc4.ifc,IFC4,4435308,8e404c4e4c9085338383a89ae57a3a31ebe96ee406214392a1bf69a6775dcecc,Electrical,same,CC BY 3.0,idem
+fire_ifc4.ifc,IFC4,905021,f04e6fb62ad10cd78177d1d390758e912e3ad65881a184cca8ea1da07c59ae23,Fire Alarm,same,CC BY 3.0,idem
