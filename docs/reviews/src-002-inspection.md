@@ -7,7 +7,7 @@ Alcance: solo lectura de los 7 archivos IFC4 recibidos del responsable (hashes e
 |---|---|---|---|
 | Arquitectura | 8 (0–34 000 mm) | 1 346 650 | 440 puertas, 158+1 282 muros, 349 columnas, 24 losas, 201 mobiliario, 60 escaleras |
 | Estructura | 15 | 100 636 | 1 970 vigas, 255 columnas, 553 zapatas, 11 losas |
-| Mecánica | 11 | 1 118 762 | 4 816 ductos, 3 916 tuberías, 462 válvulas; 466 `IfcSystem` (aire de suministro 237, extracción 35, agua caliente 29, **oxígeno 23, gas medicinal 18**, vapor 18, agua fría 13) |
+| Mecánica | 11 | 1 118 762 | 4 816 ductos, 3 916 tuberías, 462 válvulas; 466 `IfcSystem` (aire de suministro 237, extracción 35, agua caliente 29, **oxígeno 23, gas medicinal 18**, vacío 18 (`PIPING - VACUUM`), agua fría 13) |
 | Sanitaria | 5 | 361 048 | 4 308 tuberías; 65 sistemas (agua caliente, agua fría, sanitario) |
 | Rociadores | 5 | 488 638 | 1 354 rociadores; 17 sistemas |
 | Eléctrica | 7 | 64 728 | 1 272 luminarias; 221 sistemas; sin tableros, transformadores ni generadores identificables |
@@ -21,6 +21,10 @@ Alcance: solo lectura de los 7 archivos IFC4 recibidos del responsable (hashes e
 - **Georreferenciación:** no hay `IfcMapConversion` ni `IfcProjectedCRS`. La latitud y longitud del sitio **difieren entre archivos** (por ejemplo arquitectura y mecánica no coinciden entre sí ni con las demás), y la elevación es 165 811,2 en algunos y 0 en otros. Se tratan como no georreferenciadas.
 - **Datos personales en los archivos originales:** 6 de 7 archivos incluyen en `IfcPerson` una dirección de correo institucional del autor del modelo, y la cabecera de arquitectura contiene nombre de equipo y ruta de usuario de Windows. Estos datos **no deben redistribuirse**: cualquier derivado público debe omitirlos o anonimizarlos e indicarlo como cambio (CC BY exige señalar modificaciones).
 - **Identidad del edificio:** dirección "Enter address here", nombre de edificio vacío. No se sabe si representa un edificio real; no hay evidencia de que lo identifique.
+
+## Correcciones posteriores (ronda 2 del consejo, 2026-12-11)
+- Los sistemas "SV" son de **vacío**, no de vapor (verificado: 18 `PIPING - VACUUM`).
+- Aunque no hay `IfcFlowTerminal` (0, verificado), sí existen **tomas de gas medicinal modeladas como `IfcBuildingElementProxy`** con nombre `MedGasOutlet` (un agente reportó 121 instancias; la presencia del nombre está verificada, el número exacto no). No tienen recinto asociado y no declaran qué gas sirven.
 
 ## Hipótesis (no verificadas)
 - Que la geometría de las disciplinas esté alineada entre sí (no se calcularon cajas envolventes ni se federaron).
