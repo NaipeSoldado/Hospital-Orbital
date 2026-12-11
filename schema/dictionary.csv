@@ -1,0 +1,7 @@
+column,type,required,description
+id,string,yes,"Identificador ho:<tipo>:<ULID>"
+origin,enum,yes,"original, derived o synthetic"
+source_id,string,yes,Referencia a source
+valid_from,date,where_temporal,Inicio de vigencia (incluido)
+valid_to,date,where_temporal,Fin de vigencia (excluido); vacío si está vigente
+external_id,string,no,"Identificador externo, solo en entity_registry"

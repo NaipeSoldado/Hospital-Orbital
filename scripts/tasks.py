@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Tareas del proyecto, sin red: build, validate, check.
 
-Uso: python scripts/tasks.py {build|validate|check}
+Uso: python scripts/tasks.py {build|validate|check|graph}
 El Makefile solo llama a este script, que también funciona donde no hay make.
 """
 import hashlib
@@ -12,6 +12,8 @@ from pathlib import Path
 
 import jsonschema
 import yaml
+
+import graph
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIGS = ("params", "profile", "seeds")
@@ -64,6 +66,9 @@ def report(errors):
 
 def main(argv):
     task = argv[0] if len(argv) == 1 else None
+    if task == "graph":
+        print(graph.write().relative_to(ROOT).as_posix())
+        return 0
     if task == "validate":
         return report(validate())
     if task == "build":

@@ -5,7 +5,7 @@ Para la sesión que continúa en el computador del responsable. Primero: `git pu
 ## Estado
 - Revisión del consejo en 3 rondas (`docs/reviews/council-review-v0.2*.md`). Veredicto vigente: aprobado con condiciones. Planteamiento definitivo propuesto: v0.3 (aprobado, ADR-0002).
 - Decididas (ADR-0001): Chile, 250 camas, 10 pabellones, MVP = bloque quirúrgico, IFC solo referencia, tope de 15 tablas, Apache-2.0 + CC BY 4.0 (revisión jurídica pendiente), alta complejidad, nombre "Hospital Orbital", AGSS sí / N2O no, repo público, un solo responsable.
-- Plan de ejecución para Codex Cloud: `docs/coordination/codex-cloud-plan.md` (WP-00…15; WP-12 diferido, WP-14 suspendido). **WP-00 y WP-01 hechos en local** (pendientes en `blockers.md`).
+- Plan de ejecución para Codex Cloud: `docs/coordination/codex-cloud-plan.md` (WP-00…15; WP-12 diferido, WP-14 suspendido). **WP-00 a WP-02 hechos en local** (pendientes en `blockers.md`).
 - Equipo de agentes (perfiles de prompt, alias ficticios): `docs/coordination/agentes/`. Calibración ronda 1: 42/45 sin observación; ver `calibracion/resultados-ronda1.md`. Limitación: la calificó el mismo orquestador.
 
 ## Pendiente

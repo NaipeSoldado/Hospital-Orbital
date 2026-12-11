@@ -1,6 +1,6 @@
 # Plan de ejecución para Codex Cloud (planteamiento v0.3 aprobado)
 
-Estado: en curso (WP-00 y WP-01 hechos en local, ver `blockers.md`) · Fecha: 2026-12-11 · Referencia: `docs/planteamiento-v0.3.md`.
+Estado: en curso (WP-00 a WP-02 hechos en local, ver `blockers.md`) · Fecha: 2026-12-11 · Referencia: `docs/planteamiento-v0.3.md`.
 
 ## Reglas de ejecución
 1. No se inicia ningún WP sin que el responsable apruebe v0.3 y resuelva las decisiones de las que depende (columna "Depende").
@@ -18,14 +18,14 @@ Estado: en curso (WP-00 y WP-01 hechos en local, ver `blockers.md`) · Fecha: 20
 | 02 | Convenciones, diccionario, ADRs (IFC referencia; A14; precedencia inventario; independencia) | D-15, D-20 | ADRs presentes; lint de formato |
 | 03 | `check_admission.py` (compuerta) y `lint_independence.py` | D-16 | tests con casos pass/fail |
 | 04 | Fuentes y licencias: LICENSE, LICENSE-DATA, NOTICE, THIRD_PARTY.md, DISCLAIMER.md, `normas_a_verificar.csv` | D-17, D-19 | AC-LEG |
-| 05 | Las 15 tablas del MVP (planteamiento §6.7) con esquemas | WP-02 | validación de esquemas |
+| 05 | Las 20 tablas del MVP (planteamiento §6.7) con esquemas | WP-02 | validación de esquemas |
 | 06 | Validadores (PK/FK/unidades/vigencias/origen/PII) | WP-05 | AC-VAL, AC-PII |
 | 07 | Generador de hospital desde `profile.yaml` (250 camas) | D-14, D-18, D-22 | AC-CON, AC-REP |
 | 08 | Paquete bloque quirúrgico: geometría paramétrica (10 OR) e instalaciones | WP-07, D-21 | AC-GEO, AC-INF |
 | 09 | Activos, accesorios, `asset_composition`, estados | WP-05, D-15 | AC-INV |
 | 10 | Paquete inventario (~25 ítems, lotes, FEFO) y esterilización | WP-09 | AC-STE |
 | 11 | `pkg-synthetic-patient` (+ ADR A14) y agenda/KPIs | D-20 | AC-OPE, AC-PII |
-| 12 | **Diferido** por el tope de 15 tablas (mantenimiento y calibración) | ADR | n/a |
+| 12 | Mantenimiento y calibración (`maintenance_work_order`, `calibration_record`) | WP-09, ADR-0003 | AC-VAL |
 | 13 | Release SQLite, consultas, `MANIFEST.json` con hashes | WP-06…12 | AC-REP, AC-SIZ |
 | 14 | **Suspendido** hasta verificar licencia de ifcopenshell (D-24) | — | no afecta `make build` |
 | 15 | Revisión humana y clínica; decisión de publicar | todo | checklist firmada por el responsable |

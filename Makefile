@@ -1,6 +1,6 @@
 PYTHON ?= python3
 
-.PHONY: build validate check
+.PHONY: build validate check graph
 
-build validate check:
+build validate check graph:
 	$(PYTHON) scripts/tasks.py $@

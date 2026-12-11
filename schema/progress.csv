@@ -1,0 +1,17 @@
+wp,title,depends_on,status
+WP-00,Sonda y herramientas,,hecho
+WP-01,Mapa de dominios,WP-00,hecho
+WP-02,Convenciones y ADRs,WP-00,hecho
+WP-03,Compuerta y lint,WP-02,pendiente
+WP-04,Fuentes y licencias,WP-02,pendiente
+WP-05,Esquemas de tablas,WP-02,pendiente
+WP-06,Validadores,WP-05,pendiente
+WP-07,Generador del hospital,WP-06,pendiente
+WP-08,Bloque quirúrgico,WP-07,pendiente
+WP-09,Activos,WP-05,pendiente
+WP-10,Inventario y esterilización,WP-09,pendiente
+WP-11,Paciente sintético y agenda,WP-07,pendiente
+WP-12,Mantenimiento y calibración,WP-09,pendiente
+WP-13,Release,WP-08;WP-10;WP-11;WP-12,pendiente
+WP-14,Parser IFC opcional,,suspendido
+WP-15,Revisión humana,WP-13,pendiente
