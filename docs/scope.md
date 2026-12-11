@@ -29,3 +29,5 @@ Un hospital base, una muestra pequeña de espacios coherentes, sus unidades resp
 
 ## Decisiones abiertas
 Geometría base y derechos; escala y nivel de detalle; país/entorno normativo; definición de activos y límites de granularidad; política de licencias y almacenamiento; grado de simulación temporal; criterios de realismo y validación con especialistas. La aplicación consumidora no debe imponer su esquema interno al modelo de referencia.
+
+> Los dominios y su estado viven en `schema/domains.csv`. Los estados son una propuesta, a confirmar por el responsable.

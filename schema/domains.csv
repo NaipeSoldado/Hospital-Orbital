@@ -1,0 +1,20 @@
+domain_id,name,status,description,former_folder,notes
+bim-geografia,BIM y geografía,mvp,"Geometría, coordenadas y topología; archivos pesados solo externos o LFS tras revisar permisos",bim,"Geometría sintética paramétrica; IFC externo solo como referencia"
+infraestructura,Infraestructura,mvp,"Campus, edificios, niveles, zonas, recintos, elementos constructivos y capacidad física",infrastructure,"Solo bloque quirúrgico y nodos vecinos"
+instalaciones,Instalaciones,mvp,"Sistemas técnicos, redes, circuitos, dependencias y puntos de servicio; referencian activos y espacios",installations,"Grafo sintético"
+activos,Activos,mvp,"Tipos, instancias, componentes y ciclo de vida de activos físicos y digitales; un registro canónico por instancia",assets,
+organizacion,Organización,conceptual,"Servicios, unidades y responsables funcionales, independientes de la ubicación física",organization,
+servicios-clinicos,Servicios clínicos,extension,"Prestaciones, capacidades y requerimientos de recursos; sin historias clínicas reales",clinical-services,"El MVP usa solo parámetros del perfil"
+recursos-humanos,Recursos humanos,mvp,"Roles, competencias, dotación y turnos sintéticos; sin identidades reales",workforce,"Sin tabla propia en el MVP: queda en parámetros (tope D-16)"
+abastecimiento,Abastecimiento,mvp,"Insumos, medicamentos, repuestos, lotes, existencias y movimientos; separado de los activos",supply-chain,"Subconjunto del bloque; lotes FEFO"
+logistica,Logística,mvp,"Circulación, almacenamiento, recorridos y transporte interno; flujos limpios y sucios",logistics,"Solo flujos entre recintos del bloque"
+compras-contratos,Compras y contratos,extension,"Proveedores, compras, contratos, garantías y niveles de servicio",procurement-contracts,
+mantenimiento,Mantenimiento,extension,"Planes, órdenes de trabajo, calibraciones, inspecciones y fallas",maintenance,"Diferido por el tope de 15 tablas (WP-12)"
+finanzas,Finanzas,conceptual,"Centros de costo, presupuestos, CAPEX/OPEX; moneda, fecha y procedencia explícitas",finance,
+operaciones,Operaciones,mvp,"Procesos, escenarios, demanda y capacidad; simulaciones reproducibles",operations,"Agenda quirúrgica sintética"
+actividad-asistencial,Actividad asistencial,mvp,"Cirugías y flujos sintéticos o agregados; sin decisiones clínicas",,"Paquete separado pkg-synthetic-patient"
+calidad-cumplimiento,Calidad y cumplimiento,conceptual,"Requisitos, controles y auditorías con jurisdicción y vigencia; sin afirmar conformidad",quality-compliance,"Normas solo como lista a verificar"
+riesgos-continuidad,Riesgos y continuidad,mvp,"Criticidad, redundancia, dependencias y contingencias; escenarios genéricos",risk-continuity,"Solo escenarios de falla F1-F8"
+medioambiente,Medioambiente,conceptual,"Agua, energía, residuos e indicadores con unidades y vigencia",environment,
+sistemas-informacion,Sistemas de información,conceptual,"Aplicaciones, integraciones y dependencias; sin credenciales",information-systems,
+documentacion,Documentación,conceptual,"Metadatos y enlaces de manuales, certificados y planos con control de derechos",documentation,

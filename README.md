@@ -6,10 +6,11 @@ Hospital digital de referencia independiente de Naipestudio y de cualquier aplic
 Construir una representación integral, coherente, versionada y auditable de un hospital de referencia: infraestructura física, activos físicos y digitales, organización, instalaciones, procesos, recursos y operación. No es un sistema de gestión ni una réplica acreditada de un hospital real.
 
 ## Estado y decisiones pendientes
-Planteamiento v0.3 (`docs/planteamiento-v0.3.md`) aprobado; decisiones en `docs/decisions/`. Implementación iniciada (WP-00, ver `docs/coordination/codex-cloud-plan.md`). Las fuentes de `sources/catalog.csv` tienen distintos grados de verificación (ver cada fila); no se han incorporado datasets al repositorio. No se publican licencias del proyecto hasta completar la revisión jurídica. El alcance de largo plazo no implica construir todos los dominios desde la primera fase. Se excluye información identificable de personas reales, credenciales y material confidencial.
+Planteamiento v0.3 (`docs/planteamiento-v0.3.md`) aprobado; decisiones en `docs/decisions/`. Implementación iniciada (WP-00 y WP-01, ver `docs/coordination/codex-cloud-plan.md`). Las fuentes de `sources/catalog.csv` tienen distintos grados de verificación (ver cada fila); no se han incorporado datasets al repositorio. No se publican licencias del proyecto hasta completar la revisión jurídica. El alcance de largo plazo no implica construir todos los dominios desde la primera fase. Se excluye información identificable de personas reales, credenciales y material confidencial.
 
 ## Documentos iniciales
 - `docs/scope.md`: alcance y límites por dominio.
+- `schema/domains.csv`: los 19 dominios y su estado.
 - `docs/data-model.md`: modelo conceptual provisional, relaciones y reglas de integridad.
 - `docs/asset-taxonomy.md`: clasificación transversal de activos.
 - `docs/roadmap.md`: fases y criterios de salida.
