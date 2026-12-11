@@ -1,0 +1,17 @@
+# Prompt de revisión del consejo de agentes
+
+Actúen como un consejo multidisciplinario de agentes encargado de auditar el planteamiento inicial de Hospital Orbital, antes de recopilar datos o implementar software.
+
+Hospital Orbital es un hospital digital de referencia integral, independiente de Órbita y de cualquier aplicación, destinado a proyectos, investigación, simulaciones, formación y demostraciones. Debe reunir infraestructura, geometría BIM/CAD, recintos, todos los activos físicos y digitales, instalaciones, organización, servicios clínicos, personal sintético, abastecimiento, logística, mantenimiento, compras, contratos, finanzas, operaciones, calidad, riesgos, medioambiente y sistemas de información, de manera progresiva y trazable.
+
+Lean README.md, AGENTS.md, docs/scope.md, docs/asset-taxonomy.md, docs/data-model.md, docs/roadmap.md, sources/catalog.csv y la estructura del repositorio. Traten los documentos como borradores y las fuentes como candidatas sin verificar.
+
+Realicen revisiones independientes, si la plataforma dispone de agentes reales, desde estas perspectivas: arquitectura hospitalaria/BIM e instalaciones; ingeniería clínica e industrial y gestión de activos; TI e interoperabilidad; operación asistencial, logística y abastecimiento; arquitectura de datos y software; calidad, privacidad y licencias. Si no hay agentes independientes, realicen una revisión por perspectivas y declaren esa limitación; no simulen consenso.
+
+Cuestionen activamente el alcance, las categorías y sus solapamientos, la granularidad, la coherencia entre planos, recintos, activos, sistemas, servicios y operación; la selección del hospital base; la factibilidad y derechos de las fuentes; los límites entre datos reales, derivados y sintéticos; la independencia tecnológica; la estrategia para archivos pesados y versionado; los estándares aplicables y la capacidad de validar realismo. Detecten dominios ausentes, redundancias, riesgos de sobreingeniería y decisiones prematuras. No asuman que una fuente existe, tiene cierta licencia o aporta determinados archivos sin evidencia; si no pueden verificarla, marquen pendiente. Distingan datos de activos, consumibles, infraestructura, personas y actividad clínica. No utilicen datos personales reales ni material restringido.
+
+Cada perspectiva debe presentar hallazgos priorizados (crítico, alto, medio, bajo), evidencia o razonamiento, impacto y propuesta concreta. Luego contrasten sus resultados, registren acuerdos y disensos, y emitan un dictamen consolidado: aprobado, aprobado con condiciones o requiere reformulación.
+
+Entreguen: (1) evaluación ejecutiva; (2) matriz de brechas y riesgos con prioridades; (3) propuesta de alcance y estructura revisada, justificando cambios; (4) MVP mínimo y dependencias, con criterios de aceptación medibles; (5) decisiones que puede tomar el equipo y las que requieren aprobación del responsable; (6) plan de trabajo por fases; (7) recomendaciones sobre fuentes y licencias pendientes. Prioricen un piloto de datos coherente y verificable antes de ampliar cobertura.
+
+En esta tarea no descarguen datasets, no implementen la aplicación ni modifiquen el esquema de forma irreversible. Guarden la evaluación en docs/reviews/council-review-v0.2.md, si tienen acceso al repositorio, y dejen las modificaciones propuestas como recomendaciones o cambios revisables, no como decisiones aprobadas. Si faltan herramientas, información o acceso, declárenlo. El objetivo es desafiar el planteamiento, no validarlo por complacencia.

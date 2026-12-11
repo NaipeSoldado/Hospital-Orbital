@@ -1,0 +1,7 @@
+id,name,url,expected_coverage,license_status,verification_status
+SRC-001,Cutaway,https://github.com/imsemoo/cutaway,"Hospital digital ficticio; recintos, equipos y simulación",Pendiente de verificar,candidate
+SRC-002,West Riverside Hospital,https://huggingface.co/datasets/sylvainHellin/ifc-bench/tree/main/projects/west_riverside_hospital,Modelos IFC multidisciplinares,Pendiente de verificar,candidate
+SRC-003,Medical-Dental Clinic,https://github.com/buildingsmart-community/Community-Sample-Test-Files/blob/main/IFC%202.3.0.1%20%28IFC%202x3%29/Medical-Dental%20Clinic/README.md,Modelo BIM de clínica y posibles datos de activos,Pendiente de verificar,candidate
+SRC-004,Australasian Health Facility Guidelines,https://healthfacilityguidelines.com.au/content/bim-resources,Biblioteca de componentes y equipamiento por recinto,Pendiente de verificar,candidate
+SRC-005,International Health Facility Guidelines,https://iheem.healthfacilityguidelines.com/StandardComponents,"Componentes estándar, fichas y planos de recintos",Pendiente de verificar,candidate
+SRC-006,Healthcare Logistics Dataset Freiburg,https://zenodo.org/records/19085901,Redes y transporte hospitalario,Pendiente de verificar,candidate
