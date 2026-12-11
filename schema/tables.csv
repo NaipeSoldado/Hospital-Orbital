@@ -1,21 +1,21 @@
-table,domain_id,package,loaded_by,depends_on,purpose
-source,documentacion,core,WP-04,,Fuentes y su licencia
-entity_registry,activos,core,WP-07,source,Identificador estable de cada entidad y external_id
-level,infraestructura,core,WP-08,entity_registry,Niveles del edificio
-space,infraestructura,core,WP-08,level,"Recintos con polígono, tipo y zona"
-space_connection,logistica,core,WP-08,space,Puertas y tipo de flujo entre recintos
-technical_system,instalaciones,core,WP-08,entity_registry,Sistemas técnicos
-system_node,instalaciones,core,WP-08,technical_system;space,Nodos de red
-system_edge,instalaciones,core,WP-08,system_node,Conexiones entre nodos
-asset_type,activos,core,WP-09,entity_registry,Tipo y modelo de activo
-asset,activos,core,WP-09,asset_type;space,"Instancia con ubicación y estado actuales"
-asset_composition,activos,core,WP-09,asset,Piezas de un activo compuesto
-stock_lot,abastecimiento,inventory,WP-10,asset_type;space,Lotes de consumibles (FEFO)
-scenario,riesgos-continuidad,core,WP-08,technical_system,Escenarios de falla y sensibilidad
-surgical_session,operaciones,core,WP-11,space,Agenda quirúrgica sintética
-patient_episode,actividad-asistencial,synthetic-patient,WP-11,surgical_session,Episodio sintético; borrar el paquete no rompe el núcleo
-calibration_record,mantenimiento,core,WP-12,asset,Calibraciones
-maintenance_work_order,mantenimiento,core,WP-12,asset,Órdenes de trabajo
-asset_state_history,activos,core,WP-09,asset,Historial de estados
-asset_location_history,activos,core,WP-09,asset;space,Historial de ubicaciones
-staffing_shift,recursos-humanos,core,WP-11,space,Dotación sintética por turno
+table,domain_id,package,loaded_by,depends_on,purpose,used_by
+source,documentacion,core,WP-04,,Fuentes y su licencia,AC-LEG
+entity_registry,activos,core,WP-07,source,Identificador estable de cada entidad y external_id,AC-VAL
+level,infraestructura,core,WP-08,entity_registry,Niveles del edificio,AC-GEO
+space,infraestructura,core,WP-08,level,"Recintos con polígono, tipo y zona",AC-GEO
+space_connection,logistica,core,WP-08,space,Puertas y tipo de flujo entre recintos,AC-GEO
+technical_system,instalaciones,core,WP-08,entity_registry,Sistemas técnicos,AC-INF
+system_node,instalaciones,core,WP-08,technical_system;space,Nodos de red,AC-INF
+system_edge,instalaciones,core,WP-08,system_node,Conexiones entre nodos,AC-INF
+asset_type,activos,core,WP-09,entity_registry,Tipo y modelo de activo,AC-INV
+asset,activos,core,WP-09,asset_type;space,Instancia con ubicación y estado actuales,AC-INV
+asset_composition,activos,core,WP-09,asset,Piezas de un activo compuesto,AC-INV;AC-STE
+stock_lot,abastecimiento,inventory,WP-10,asset_type;space,Lotes de consumibles (FEFO),AC-INV
+scenario,riesgos-continuidad,core,WP-08,technical_system,Escenarios de falla y sensibilidad,AC-INF
+surgical_session,operaciones,core,WP-11,space,Agenda quirúrgica sintética,AC-OPE
+patient_episode,actividad-asistencial,synthetic-patient,WP-11,surgical_session,Episodio sintético; borrar el paquete no rompe el núcleo,AC-OPE;AC-PII
+calibration_record,mantenimiento,core,WP-12,asset,Calibraciones,AC-VAL
+maintenance_work_order,mantenimiento,core,WP-12,asset,Órdenes de trabajo,AC-VAL
+asset_state_history,activos,core,WP-09,asset,Historial de estados,AC-STE
+asset_location_history,activos,core,WP-09,asset;space,Historial de ubicaciones,AC-VAL
+staffing_shift,recursos-humanos,core,WP-11,space,Dotación sintética por turno,AC-OPE

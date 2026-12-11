@@ -2,7 +2,7 @@ wp,title,depends_on,status
 WP-00,Sonda y herramientas,,hecho
 WP-01,Mapa de dominios,WP-00,hecho
 WP-02,Convenciones y ADRs,WP-00,hecho
-WP-03,Compuerta y lint,WP-02,pendiente
+WP-03,Compuerta y lint,WP-02,hecho
 WP-04,Fuentes y licencias,WP-02,pendiente
 WP-05,Esquemas de tablas,WP-02,pendiente
 WP-06,Validadores,WP-05,pendiente

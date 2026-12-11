@@ -13,7 +13,9 @@ from pathlib import Path
 import jsonschema
 import yaml
 
+import check_admission
 import graph
+import lint_independence
 
 ROOT = Path(__file__).resolve().parents[1]
 CONFIGS = ("params", "profile", "seeds")
@@ -58,6 +60,11 @@ def build(out_dir=None):
     return manifest
 
 
+def project_errors():
+    """Configuración, compuerta de admisión e independencia."""
+    return validate() + check_admission.check() + lint_independence.lint()
+
+
 def report(errors):
     for error in errors:
         print(error, file=sys.stderr)
@@ -70,14 +77,16 @@ def main(argv):
         print(graph.write().relative_to(ROOT).as_posix())
         return 0
     if task == "validate":
-        return report(validate())
+        for warning in check_admission.warnings():
+            print(f"aviso: {warning}", file=sys.stderr)
+        return report(project_errors())
     if task == "build":
         if report(validate()):
             return 1
         print(build().relative_to(ROOT).as_posix())
         return 0
     if task == "check":
-        if report(validate()):
+        if report(project_errors()):
             return 1
         build()
         return subprocess.call([sys.executable, "-m", "pytest", "-q"], cwd=ROOT)

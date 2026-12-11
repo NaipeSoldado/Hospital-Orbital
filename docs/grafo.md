@@ -11,7 +11,7 @@ flowchart LR
   WP_00["WP-00 Sonda y herramientas"]:::hecho
   WP_01["WP-01 Mapa de dominios"]:::hecho
   WP_02["WP-02 Convenciones y ADRs"]:::hecho
-  WP_03["WP-03 Compuerta y lint"]:::pendiente
+  WP_03["WP-03 Compuerta y lint"]:::hecho
   WP_04["WP-04 Fuentes y licencias"]:::pendiente
   WP_05["WP-05 Esquemas de tablas"]:::pendiente
   WP_06["WP-06 Validadores"]:::pendiente

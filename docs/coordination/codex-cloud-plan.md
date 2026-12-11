@@ -1,6 +1,6 @@
 # Plan de ejecución para Codex Cloud (planteamiento v0.3 aprobado)
 
-Estado: en curso (WP-00 a WP-02 hechos en local, ver `blockers.md`) · Fecha: 2026-12-11 · Referencia: `docs/planteamiento-v0.3.md`.
+Estado: en curso (WP-00 a WP-03 hechos en local, ver `blockers.md`) · Fecha: 2026-12-11 · Referencia: `docs/planteamiento-v0.3.md`.
 
 ## Reglas de ejecución
 1. No se inicia ningún WP sin que el responsable apruebe v0.3 y resuelva las decisiones de las que depende (columna "Depende").
