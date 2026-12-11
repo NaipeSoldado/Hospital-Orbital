@@ -1,6 +1,6 @@
-# Plan de ejecución para Codex Cloud (NO iniciar hasta aprobación)
+# Plan de ejecución para Codex Cloud (planteamiento v0.3 aprobado)
 
-Estado: propuesto · Fecha: 2026-12-11 · Referencia: `docs/planteamiento-v0.3.md`.
+Estado: en curso (WP-00 hecho en local, ver `blockers.md`) · Fecha: 2026-12-11 · Referencia: `docs/planteamiento-v0.3.md`.
 
 ## Reglas de ejecución
 1. No se inicia ningún WP sin que el responsable apruebe v0.3 y resuelva las decisiones de las que depende (columna "Depende").
@@ -31,4 +31,4 @@ Estado: propuesto · Fecha: 2026-12-11 · Referencia: `docs/planteamiento-v0.3.m
 | 15 | Revisión humana y clínica; decisión de publicar | todo | checklist firmada por el responsable |
 
 ## Tareas bloqueantes para el responsable (antes de WP-00)
-Aprobar v0.3 (D-14…D-22 ya decididas en ADR-0001); verificar qué red, dependencias y permisos de escritura tiene Codex Cloud; decidir si Claude y Codex se alternan por rama (`claude/…` y `codex/…`) con Git como único canal de integración.
+v0.3 ya aprobado (ADR-0002); falta verificar qué red, dependencias y permisos de escritura tiene Codex Cloud; decidir si Claude y Codex se alternan por rama (`claude/…` y `codex/…`) con Git como único canal de integración.

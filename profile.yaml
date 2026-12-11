@@ -1,0 +1,19 @@
+# Fuente única del perfil del hospital (planteamiento v0.3 §6.2).
+# [D] = decidido por el responsable; [S] = supuesto sin validación clínica.
+name: Hospital Orbital          # [D] D-19
+country: CL                     # [D]
+complexity: alta                # [S] D-18
+beds_total: 250                 # [D] D-14
+beds_sensitivity: [300]         # [D] solo escenario de sensibilidad
+beds:                           # [S] desglose por validar
+  hospitalizacion: 152
+  uci: 24
+  intermedio: 24
+  pediatria: 20
+  obstetricia: 16
+  neonatal: 8
+  cma: 6
+operating_rooms:
+  total: 10                     # [D]
+  standard: 8                   # [S]
+  large: 2                      # [S]

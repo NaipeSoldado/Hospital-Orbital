@@ -1,12 +1,12 @@
 # Hospital Orbital
 
-Hospital digital de referencia independiente de Naipestudio, reutilizable en proyectos de ingeniería, software, investigación, formación, simulación y demostraciones (incluido Órbita).
+Hospital digital de referencia independiente de Naipestudio y de cualquier aplicación consumidora, reutilizable en proyectos de ingeniería, software, investigación, formación, simulación y demostraciones.
 
 ## Visión
 Construir una representación integral, coherente, versionada y auditable de un hospital de referencia: infraestructura física, activos físicos y digitales, organización, instalaciones, procesos, recursos y operación. No es un sistema de gestión ni una réplica acreditada de un hospital real.
 
 ## Estado y decisiones pendientes
-Propuesta v0.2, previa a revisión del consejo de agentes. No se ha elegido hospital base, país de referencia normativo, complejidad, capacidad, licencia global ni tecnología definitiva. Las fuentes de `sources/catalog.csv` son candidatas no verificadas; no se han descargado datasets. El alcance de largo plazo no implica construir todos los dominios desde la primera fase. Se excluye información identificable de personas reales, credenciales y material confidencial.
+Planteamiento v0.3 (`docs/planteamiento-v0.3.md`) aprobado; decisiones en `docs/decisions/`. Implementación iniciada (WP-00, ver `docs/coordination/codex-cloud-plan.md`). Las fuentes de `sources/catalog.csv` tienen distintos grados de verificación (ver cada fila); no se han incorporado datasets al repositorio. No se publican licencias del proyecto hasta completar la revisión jurídica. El alcance de largo plazo no implica construir todos los dominios desde la primera fase. Se excluye información identificable de personas reales, credenciales y material confidencial.
 
 ## Documentos iniciales
 - `docs/scope.md`: alcance y límites por dominio.

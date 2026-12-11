@@ -2,7 +2,7 @@
 
 Actúen como un consejo multidisciplinario de agentes encargado de auditar el planteamiento inicial de Hospital Orbital, antes de recopilar datos o implementar software.
 
-Hospital Orbital es un hospital digital de referencia integral, independiente de Órbita y de cualquier aplicación, destinado a proyectos, investigación, simulaciones, formación y demostraciones. Debe reunir infraestructura, geometría BIM/CAD, recintos, todos los activos físicos y digitales, instalaciones, organización, servicios clínicos, personal sintético, abastecimiento, logística, mantenimiento, compras, contratos, finanzas, operaciones, calidad, riesgos, medioambiente y sistemas de información, de manera progresiva y trazable.
+Hospital Orbital es un hospital digital de referencia integral, independiente de cualquier aplicación, destinado a proyectos, investigación, simulaciones, formación y demostraciones. Debe reunir infraestructura, geometría BIM/CAD, recintos, todos los activos físicos y digitales, instalaciones, organización, servicios clínicos, personal sintético, abastecimiento, logística, mantenimiento, compras, contratos, finanzas, operaciones, calidad, riesgos, medioambiente y sistemas de información, de manera progresiva y trazable.
 
 Lean README.md, AGENTS.md, docs/scope.md, docs/asset-taxonomy.md, docs/data-model.md, docs/roadmap.md, sources/catalog.csv y la estructura del repositorio. Traten los documentos como borradores y las fuentes como candidatas sin verificar.
 

@@ -1,0 +1,35 @@
+# Parámetros del bloque quirúrgico (planteamiento v0.3 §6.3-6.6). Todo [S] salvo indicación.
+geometry:
+  crs: CRS-LOCAL-ORBITAL-01
+  module_mm: 600
+  grid_mm: 7200
+  level_l0_mm: 0
+  level_l1_mm: 5000
+  or_area_m2: 50
+  or_large_area_m2: 60
+  circulation_factor: 1.6
+  preop_places: 20              # puestos del bloque, no camas
+  pacu_places: 20               # puestos del bloque, no camas
+infrastructure:
+  or_power_kva: 12
+  diversity: 0.8
+  cssd_power_kva: 60
+  generators: {count: 2, kva: 250}
+  ups: {count: 2, kva: 20, minutes: 10}
+  air_changes_per_hour: 20
+  or_pressure_pa: 15
+  autoclaves: {count: 2, kg_per_hour: 150}
+  boilers: {count: 2, kg_per_hour: 300}
+  agss: true                    # D-21
+  n2o: false                    # D-21
+schedule:
+  days: 28
+  elective_arrivals_per_or_day: 3.2
+  urgent_arrivals_per_day: 6
+  duration_median_min: 90
+  duration_sigma: 0.45
+  turnover_mean_min: 35
+  turnover_sd_min: 8
+  turnover_min_min: 20
+  turnover_max_min: 60
+  cancellation_rate: 0.08

@@ -28,4 +28,4 @@ Por conjunto y por registro cuando sea necesario: `source_id`, versión, referen
 IDs únicos; referencias válidas; jerarquías sin ciclos; cardinalidades y vigencias consistentes; unidades y moneda explícitas; ubicaciones y capacidades plausibles; correspondencia geométrica; restricciones de licencias; ausencia de datos personales; reproducibilidad de transformaciones. Evaluar IFC/COBie para activos y espacios y otros estándares por dominio, sin adoptar un formato universal a priori.
 
 ## Separación lógica
-Datos originales autorizados, transformación y datos normalizados, escenarios sintéticos y exportaciones versionadas. El repositorio será independiente de una aplicación o motor de base de datos. Definir contrato de exportación antes de cualquier integración con Órbita.
+Datos originales autorizados, transformación y datos normalizados, escenarios sintéticos y exportaciones versionadas. El repositorio será independiente de una aplicación o motor de base de datos. Un perfil de exportación para un consumidor concreto solo se admite con consumidor real, prueba de conformidad y ADR (planteamiento v0.3 §2).

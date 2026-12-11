@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["name", "country", "complexity", "beds_total", "beds_sensitivity", "beds", "operating_rooms"],
+  "properties": {
+    "name": {"type": "string", "minLength": 1},
+    "country": {"type": "string", "pattern": "^[A-Z]{2}$"},
+    "complexity": {"enum": ["baja", "media", "alta"]},
+    "beds_total": {"type": "integer", "minimum": 1},
+    "beds_sensitivity": {"type": "array", "items": {"type": "integer", "minimum": 1}},
+    "beds": {"type": "object", "minProperties": 1, "additionalProperties": {"type": "integer", "minimum": 0}},
+    "operating_rooms": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["total", "standard", "large"],
+      "properties": {
+        "total": {"type": "integer", "minimum": 6, "maximum": 10},
+        "standard": {"type": "integer", "minimum": 0},
+        "large": {"type": "integer", "minimum": 0}
+      }
+    }
+  }
+}

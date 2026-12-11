@@ -1,7 +1,7 @@
 # Instrucciones para agentes — Hospital Orbital
 
 ## Misión
-Construir progresivamente un hospital digital de referencia integral, coherente, reutilizable e independiente de aplicaciones. Leer README.md y los documentos de alcance, taxonomía, modelo y hoja de ruta antes de modificar el proyecto.
+Construir progresivamente un hospital digital de referencia integral, coherente, reutilizable e independiente de aplicaciones: ningún archivo normativo ni dato núcleo nombra o depende de un software consumidor, y el núcleo se construye sin red, sin binarios de terceros y sin leer IFC. Manda `docs/planteamiento-v0.3.md` (aprobado). Leer ese documento, README.md y los documentos de alcance, taxonomía, modelo y hoja de ruta antes de modificar el proyecto.
 
 ## Reglas no negociables
 - Diferenciar hechos comprobados, supuestos y propuestas. No presentar fuentes candidatas como verificadas.
@@ -15,5 +15,5 @@ Construir progresivamente un hospital digital de referencia integral, coherente,
 - Evitar código o datos duplicados entre dominios. Documentar decisiones y supuestos; mantener scripts reproducibles, cambios pequeños y pruebas.
 - No construir interfaz, backend definitivo ni integraciones comerciales hasta que el alcance y piloto hayan sido validados.
 
-## Tarea inicial — revisión del consejo
-Usar `docs/council-review.md` para auditar el planteamiento y registrar hallazgos, disensos y decisiones pendientes. No afirmar que agentes independientes han intervenido si no existe ejecución real de tales agentes. La revisión no autoriza descargar o copiar datasets. Tras aprobación del responsable, iniciar la auditoría de fuentes y seleccionar hospital base siguiendo la hoja de ruta. Si falta acceso a Internet u otra capacidad, registrar el bloqueo sin inventar resultados.
+## Estado de trabajo
+La revisión del consejo ya se ejecutó (`docs/reviews/`) y el planteamiento v0.3 está aprobado. Seguir `docs/coordination/codex-cloud-plan.md`. No afirmar que agentes independientes han intervenido si no existe ejecución real de tales agentes. La aprobación no autoriza descargar o copiar datasets. Si falta acceso a Internet u otra capacidad, registrar el bloqueo sin inventar resultados.

@@ -1,6 +1,6 @@
-# Hospital Orbital — Planteamiento v0.3 (documento definitivo propuesto)
+# Hospital Orbital — Planteamiento v0.3 (documento definitivo)
 
-Estado: **propuesto, pendiente de aprobación del responsable** · Fecha: 2026-12-11
+Estado: **aprobado por el responsable** (ADR-0002) · Fecha: 2026-12-11
 Base: `council-review-v0.2.md` (ronda 1), `-round2.md`, `-round3.md` y las propuestas P1–P8 de Codex. No se ha iniciado ninguna implementación.
 Convención: **[D]** decidido por el responsable · **[S]** supuesto · **[P]** propuesta del consejo · **[V]** verificado con evidencia · **[?]** pendiente.
 
@@ -92,17 +92,16 @@ Cada uno medible con un comando; Codex declara solo los de su WP.
 Fase 0 (hecha): revisión y evidencia de fuentes. Fase 1: aprobación + ADR + decisiones D-14…D-24. Fase 2: tooling, convenciones, compuerta, fuentes/licencias (WP-00…04). Fase 3: núcleo y validadores (WP-05, 06). Fase 4: generador del hospital y bloque (WP-07, 08). Fase 5: activos, inventario, paciente sintético (WP-09…11). Fase 6: mantenimiento, release y consultas (WP-12, 13). Fase 7: revisión humana y clínica (WP-15) → recién entonces valorar publicación. Detalle en `docs/coordination/codex-cloud-plan.md`.
 
 ## 9. Condiciones de la ronda 2 que quedan sin efecto
-B1–B3, B5, B8, B9 y B14 (suponían IFC como envolvente o derivados). Se registrarán en un ADR (WP-02). Se enmienda A14 y la redacción de independencia en README, data-model y AGENTS.md **solo tras aprobación**.
+B1–B3, B5, B8, B9 y B14 (suponían IFC como envolvente o derivados). Se registrarán en un ADR (WP-02). Se enmienda A14 y la redacción de independencia en README, data-model, council-review y AGENTS.md **solo tras aprobación** (otorgada; ver ADR-0002).
 
 ## 10. Riesgos principales
 Repo público sin licencias; PII en IFC; contaminación por SRC-004/005; cifras [S] sin validación clínica; Codex Cloud sin red o con permisos distintos (no verificado); crecimiento de tablas.
 
 ## 11. Registro de decisiones
-**Decididas [D] (hasta 2026-12-11):** Chile; ~250 camas (D-14); MVP = bloque quirúrgico; 10 pabellones; repo público; reutilización solo por terceros (DEMO); IFC solo referencia; mayoría sintético; registros sintéticos por paciente; consumible hasta 5 usos; caja de instrumental = activo compuesto; parser IFC autorizado; responsable único; D-15 precedencia de inventario aprobada; **D-16 tope de 15 tablas para el MVP**; D-17 Apache-2.0 + CC BY 4.0 datos (recomendación aceptada; revisión jurídica sigue pendiente antes de publicar); D-18 alta complejidad; D-19 nombre "Hospital Orbital"; D-20 enmendar A14, AGENTS.md y menciones de independencia vía ADR; D-21 AGSS sí, N2O no; D-22 validación de valores de mercado por el agente especialista "Hassan Mercader" (ver `docs/coordination/agentes-especialistas.md`).
+**Decididas [D] (hasta 2026-12-11):** Chile; ~250 camas (D-14); MVP = bloque quirúrgico; 10 pabellones; repo público; reutilización solo por terceros (DEMO); IFC solo referencia; mayoría sintético; registros sintéticos por paciente; consumible hasta 5 usos; caja de instrumental = activo compuesto; parser IFC autorizado; responsable único; D-15 precedencia de inventario aprobada; **D-16 tope de 15 tablas para el MVP**; D-17 Apache-2.0 + CC BY 4.0 datos (recomendación aceptada; revisión jurídica sigue pendiente antes de publicar); D-18 alta complejidad; D-19 nombre "Hospital Orbital" (D-19b cerrada: el responsable confirma que no existe una institución real con ese nombre, ADR-0002); D-20 enmendar A14, AGENTS.md y menciones de independencia vía ADR; D-21 AGSS sí, N2O no; D-22 validación de valores de mercado por el agente especialista "Hassan Mercader" (ver `docs/coordination/agentes-especialistas.md`).
 **Sin resolver:**
 | ID | Estado | Tratamiento provisional |
 |---|---|---|
-| D-19b | Nombre "Hospital Orbital": no se pudo comprobar que no coincida con una institución real (sin acceso a buscadores) y se parece al software consumidor "Órbita" | El responsable busca el nombre en Chile y confirma; `lint_independence` debe aceptar el nombre del proyecto pero no referencias al software |
 | D-22b | Los valores clínicos/ingenieriles [S] siguen sin validador humano; Hassan Mercader cubre solo precios y costos | Marcar [S] todo lo no sustentado |
 | D-23 | Entorno de Codex Cloud desconocido | WP-00 empieza con una sonda de entorno y deja el resultado en `docs/coordination/entorno-codex.md`; se asume sin red |
 | D-24 | Licencia de ifcopenshell sin verificar | No instalar ni usar; WP-14 queda suspendido hasta verificar licencia |

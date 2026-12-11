@@ -1,0 +1,11 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["geometry", "infrastructure", "schedule"],
+  "properties": {
+    "geometry": {"type": "object", "minProperties": 1},
+    "infrastructure": {"type": "object", "minProperties": 1},
+    "schedule": {"type": "object", "minProperties": 1}
+  }
+}
